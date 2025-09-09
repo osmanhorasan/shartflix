@@ -1,0 +1,258 @@
+{
+  "@@locale": "en",
+  
+  "appName": "ShartFlix",
+  "@appName": {
+    "description": "The name of the application"
+  },
+  
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile navigation label"
+  },
+  
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  
+  "register": "Register",
+  "@register": {
+    "description": "Register button text"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "name": "Name",
+  "@name": {
+    "description": "Name field label"
+  },
+  
+  "passwordAgain": "Password Again",
+  "@passwordAgain": {
+    "description": "Password again field label"
+  },
+  
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link text"
+  },
+  
+  "dontHaveAccount": "Don't have an account?",
+  "@dontHaveAccount": {
+    "description": "Text for users who don't have an account"
+  },
+  
+  "haveAccount": "Already have an account?",
+  "@haveAccount": {
+    "description": "Text for users who already have an account"
+  },
+  
+  "signUp": "Sign Up",
+  "@signUp": {
+    "description": "Sign up button text"
+  },
+  
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  
+  "loginWithCredentials": "Login with your credentials",
+  "@loginWithCredentials": {
+    "description": "Login screen subtitle"
+  },
+  
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Create account screen title"
+  },
+  
+  "enterCredentialsToRegister": "Enter your credentials to register",
+  "@enterCredentialsToRegister": {
+    "description": "Register screen subtitle"
+  },
+  
+  "emailRequired": "Email is required",
+  "@emailRequired": {
+    "description": "Email validation error"
+  },
+  
+  "validEmailRequired": "Please enter a valid email",
+  "@validEmailRequired": {
+    "description": "Email format validation error"
+  },
+  
+  "passwordRequired": "Password is required",
+  "@passwordRequired": {
+    "description": "Password validation error"
+  },
+  
+  "passwordMinLength": "Password must be at least 6 characters",
+  "@passwordMinLength": {
+    "description": "Password length validation error"
+  },
+  
+  "nameRequired": "Name is required",
+  "@nameRequired": {
+    "description": "Name validation error"
+  },
+  
+  "validNameRequired": "Please enter a valid name",
+  "@validNameRequired": {
+    "description": "Name format validation error"
+  },
+  
+  "passwordAgainRequired": "Password again is required",
+  "@passwordAgainRequired": {
+    "description": "Password again validation error"
+  },
+  
+  "passwordsDoNotMatch": "Passwords do not match",
+  "@passwordsDoNotMatch": {
+    "description": "Password match validation error"
+  },
+  
+  "acceptTerms": "I have read and accept the",
+  "@acceptTerms": {
+    "description": "Terms acceptance text"
+  },
+  
+  "termsAndConditions": "terms and conditions",
+  "@termsAndConditions": {
+    "description": "Terms and conditions link text"
+  },
+  
+  "pleaseReadTerms": "Please read the terms and conditions to continue.",
+  "@pleaseReadTerms": {
+    "description": "Terms acceptance instruction"
+  },
+  
+  "acceptTermsError": "Please accept the terms and conditions",
+  "@acceptTermsError": {
+    "description": "Terms acceptance error message"
+  },
+  
+  "uploadPhoto": "Upload Photo",
+  "@uploadPhoto": {
+    "description": "Upload photo screen title"
+  },
+  
+  "uploadPhotoDescription": "You can upload an image for your profile photo",
+  "@uploadPhotoDescription": {
+    "description": "Upload photo screen description"
+  },
+  
+  "continueText": "Continue",
+  "@continueText": {
+    "description": "Continue button text"
+  },
+  
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button text"
+  },
+  
+  "imageSelectedSuccessfully": "Image selected successfully!",
+  "@imageSelectedSuccessfully": {
+    "description": "Image selection success message"
+  },
+  
+  "imageSelectionError": "Error occurred while selecting image: {error}",
+  "@imageSelectionError": {
+    "description": "Image selection error message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "addPhoto": "Add Photo",
+  "@addPhoto": {
+    "description": "Add photo button text"
+  },
+  
+  "favorites": "Favorites",
+  "@favorites": {
+    "description": "Favorites section title"
+  },
+  
+  "noFavoriteMovies": "No favorite movies found",
+  "@noFavoriteMovies": {
+    "description": "No favorites message"
+  },
+  
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Try again button text"
+  },
+  
+  "noMoviesFound": "No movies found",
+  "@noMoviesFound": {
+    "description": "No movies found message"
+  },
+  
+  "readMore": "Read More",
+  "@readMore": {
+    "description": "Read more link text"
+  },
+  
+  "readLess": "Read Less",
+  "@readLess": {
+    "description": "Read less link text"
+  },
+  
+  "limitedOffer": "Limited Offer",
+  "@limitedOffer": {
+    "description": "Limited offer text"
+  },
+  
+  "bonusesYouWillReceive": "Bonuses You Will Receive",
+  "@bonusesYouWillReceive": {
+    "description": "Bonuses section title"
+  },
+  
+  "selectJetonPackage": "Select a jeton package to unlock",
+  "@selectJetonPackage": {
+    "description": "Jeton package selection instruction"
+  },
+  
+  "viewAllJeton": "View All Jeton",
+  "@viewAllJeton": {
+    "description": "View all jeton button text"
+  },
+  
+  "jetonPackageDescription": "Choose your jeton package to earn bonuses and unlock new episodes!",
+  "@jetonPackageDescription": {
+    "description": "Jeton package description"
+  },
+  
+  "pageNotFound": "Page not found",
+  "@pageNotFound": {
+    "description": "404 error message"
+  },
+  
+  "jeton": "Jeton",
+  "@jeton": {
+    "description": "Jeton currency name"
+  },
+  
+  "weekly": "Weekly",
+  "@weekly": {
+    "description": "Weekly period text"
+  }
+}
